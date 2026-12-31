@@ -902,8 +902,8 @@ footer .legal { grid-column: 1 / -1; color: var(--mute); font-size: 13px; border
     </div>
     <div><h4>Services</h4><ul><li><a href="#services">Websites</a></li><li><a href="#services">Google visibility</a></li><li><a href="#services">Ad management</a></li><li><a href="#services">AI Receptionist</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="#launch">How we launch</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#about">About</a></li></ul></div>
-    <div><h4>Contact</h4><ul><li>(559) 492-0118</li><li>Fresno, California</li></ul></div>
-    <div class="legal"><span>© 2026 Meshup Labs</span><span>Privacy · Terms</span></div>
+    <div><h4>Contact</h4><ul><li>(559) 492-0118</li><li><a href="mailto:info@meshupstudio.com">info@meshupstudio.com</a></li><li>Fresno, California</li></ul></div>
+    <div class="legal"><span>© 2026 Meshup Labs, a brand of Meshup Studio LLC</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div>
   </div>
 </footer>
 
@@ -1104,5 +1104,21 @@ footer .legal { grid-column: 1 / -1; color: var(--mute); font-size: 13px; border
   })();
 </script>
 
+<!-- GoHighLevel chat widget: collects SMS opt-in consent -->
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b35cc384dc41ad87296a474"></script>
+<script>
+/* On phones, lift the closed chat button above the fixed call bar. */
+(function () {
+  var tries = 0, t = setInterval(function () {
+    var w = document.querySelector("chat-widget"), r = w && w.shadowRoot;
+    if (r) {
+      var st = document.createElement("style");
+      st.textContent = "@media (max-width:640px){#lc_text-widget:not(.lc_text-widget--active),#lc_text-widget--btn:not(.active){bottom:96px!important}}";
+      r.appendChild(st);
+    }
+    if (r || ++tries > 60) clearInterval(t);
+  }, 500);
+})();
+</script>
 </body>
 </html>
